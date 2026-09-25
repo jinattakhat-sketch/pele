@@ -1,0 +1,12 @@
+# MATLAB autosave, editor, and generated files
+*.asv
+*.autosave
+*.m~
+*.mlx.autosave
+*.fig
+*.mat
+slprj/
+codegen/
+*.mex*
+.DS_Store
+Thumbs.db
